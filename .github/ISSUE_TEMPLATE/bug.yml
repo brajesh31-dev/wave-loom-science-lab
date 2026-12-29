@@ -1,0 +1,16 @@
+name: Wave model or interaction defect
+description: Report reproducible behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: values
+    attributes:
+      label: Applied A/B settings and probe index
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual outcomes, browser and viewport
+    validations:
+      required: true
