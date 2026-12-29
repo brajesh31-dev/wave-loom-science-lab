@@ -1,0 +1,3 @@
+# Provenance
+
+The official [Global Game Jam history](https://globalgamejam.org/history) records the 2017 theme Waves. This is independent conceptual inspiration; no contest entry, participation, award, association or source import is claimed. The original artwork uses hand-authored SVG geometry and native CSS. The synthetic sine superposition is dimensionless graphic education, not music, sound, recorded data, calibrated measurements or engineering guidance.
