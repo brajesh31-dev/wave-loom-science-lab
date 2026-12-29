@@ -1,0 +1,3 @@
+# Security
+
+Static local-only graphic demonstration. No personal data, credentials, network service, storage or external runtime assets. State is bounded integers; readouts use textContent, geometry uses numeric attributes. The browser test server serves only known project paths on loopback. Report a reproducible security issue via the repository Security tab if available, with affected commit and minimal benign reproduction. Do not disclose secrets publicly. No response SLA is claimed.
