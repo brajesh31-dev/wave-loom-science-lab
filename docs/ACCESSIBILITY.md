@@ -1,0 +1,3 @@
+# Accessibility
+
+All six parameter sliders and the probe are native range inputs with explicit labels and numeric outputs. Presets, Apply, Undo and Reset are native buttons, with disabled Undo when history is empty. Keyboard arrows/Home/End work without custom key interception. A status reports draft or applied actions; the current applied receipt and numeric probe accompany the graphic. Wave A is solid, Wave B dashed, Sum heavier; their labels and probe values convey differences beyond color. The graph has a title and description. The layout narrows to a single column, and no continuous animation or sound is present. This is not a formal WCAG certification.
