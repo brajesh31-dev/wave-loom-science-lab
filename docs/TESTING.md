@@ -1,0 +1,5 @@
+# Verification
+
+Use Node 24 and npm test. The browser runner uses an existing Chrome executable: CHROMIUM_PATH=/path/to/chrome npm run test:browser. Install test-only playwright@1.62.1 with npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright@1.62.1. Workflows pin Actions and verify before Pages deploy; CodeQL scans JavaScript and Actions.
+
+The finite product has (7×6×4)^2 = 28,224 configurations. Every sample in the 120 unique interval is independently checked, with analytic RMS and sampled peak; the endpoints are checked for periodicity. Constructive maximum 8 and cancellation close to zero; transaction bounds and invalid inputs are tested. Hosted browser fixture covers 1280,768,390,320 widths × two motion preferences, draft isolation, true SVG path mutations, probe at sample15 and its y geometry, cancellation, unchanged Apply, retained probe Undo, Reset and missing route. Local filesystem/hosted browser results are not yet available at candidate preparation time.
