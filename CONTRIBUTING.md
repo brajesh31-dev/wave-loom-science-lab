@@ -1,0 +1,3 @@
+# Contributing
+
+Preserve the explicit normalized mathematical contract, deterministic test oracles and independent probe. Add tests for any new configuration or UI behavior. Keep native slider/keyboard and narrow viewport behavior. Use only original or separately approved assets; no sound or runtime dependency. Provide actual observed evidence and avoid reducing test assertions to make a change pass.
